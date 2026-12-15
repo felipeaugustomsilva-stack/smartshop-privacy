@@ -313,6 +313,16 @@
       <li>Para vincular, você entra numa página do ShopNow com o seu e-mail e senha, ou com Google ou Apple, e escolhe a casa. Guardamos o <strong>vínculo</strong> (a sua conta e a casa escolhida) e códigos de acesso que só servem para a skill, guardados de forma que não podem ser lidos de volta. A Amazon guarda esses códigos para falar com o ShopNow</li>
       <li>A skill não é dirigida a crianças</li>
     </ul>
+
+    <p class="sub">WhatsApp (piloto)</p>
+    <p>Se você vincular o seu número ao assistente do ShopNow no WhatsApp, pode mandar mensagens de texto para pôr itens na lista aberta da casa escolhida e perguntar o que falta. Nesse caso:</p>
+    <ul>
+      <li>A mensagem passa pela <strong>Meta (WhatsApp)</strong>, que a trata pela política dela. Recebemos o texto que você mandou e o seu número, só para responder; <strong>não guardamos o texto da mensagem nem o seu número</strong>: guardamos apenas o vínculo (a sua conta, a casa escolhida e uma versão do número que não pode ser lida de volta) e os itens que você pediu, que ficam no seu nome na lista. Quando você pede para criar uma lista e já existe uma aberta, guardamos por até 10 minutos, só para esperar a sua escolha, o nome da lista e os itens já separados, e apagamos em seguida</li>
+      <li>O texto é lido por inteligência artificial (Claude, da Anthropic) só para separar os itens, sem o seu nome nem dados da casa</li>
+      <li>Só entendemos texto: áudios, fotos e documentos não são baixados. O assistente não funciona em grupos</li>
+      <li>Para vincular você gera um código no app (vale 10 minutos, uso único, guardado de forma que não pode ser lido de volta). Ao mandar o código, criamos um <strong>pedido</strong> que um dono da casa precisa aceitar no app; o pedido guarda a sua conta, a casa e <strong>os 4 últimos dígitos do seu número</strong>, só para o dono reconhecer quem pediu (nunca o número inteiro), e é apagado ao ser aceito, recusado ou em 24 horas. Os donos da casa veem o seu nome e esses 4 dígitos, e podem remover a casa do seu vínculo. Para desvincular, mande "sair" no WhatsApp ou use o app</li>
+      <li>O recurso é um piloto fechado e não é dirigido a crianças</li>
+    </ul>
   </div>
 
   <div class="section">
@@ -460,6 +470,11 @@
           <td><a href="https://www.amazon.com.br/gp/help/customer/display.html?nodeId=GVP69FUJ48X9DK8V" target="_blank" rel="noopener">Alexa e sua privacidade (Amazon)</a></td>
         </tr>
         <tr>
+          <td><strong>Meta (WhatsApp)</strong></td>
+          <td>Só se você vincular o seu número ao assistente do ShopNow no WhatsApp: a Meta entrega as suas mensagens de texto e as nossas respostas</td>
+          <td><a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener">Política de Privacidade do WhatsApp</a></td>
+        </tr>
+        <tr>
           <td><strong>Zoho</strong></td>
           <td>Caixa do e-mail de contato (contato@shopnowapp.com.br): recebe e guarda as mensagens que você nos envia e envia os avisos às escolas que mandam a lista de material</td>
           <td><a href="https://www.zoho.com/privacy.html" target="_blank" rel="noopener">zoho.com/privacy</a></td>
@@ -503,6 +518,7 @@
       <li>Se você sair da lista de e-mails, guardamos um <strong>código derivado do seu endereço</strong> (não o endereço em si, e que não permite voltar a ele) numa lista de quem não recebe mais e-mail. Esse código fica <strong>mesmo depois da exclusão da conta</strong>, para que uma nova conta com o mesmo e-mail não volte a receber campanhas sem você pedir</li>
       <li>O token de notificação deste aparelho é removido quando você sai da conta</li>
       <li>O <strong>vínculo com a Alexa</strong> fica até você desvincular a skill no app da Alexa (os códigos de acesso deixam de valer em até 180 dias e são apagados sozinhos), sair da casa escolhida ou excluir a conta. Os códigos de acesso da skill valem 1 hora (renovados pela Amazon) e são apagados automaticamente depois de vencer</li>
+      <li>O <strong>vínculo com o WhatsApp</strong> fica até você mandar "sair", desvincular no app ou excluir a conta; o código de vínculo vale 10 minutos e o pedido de vínculo, 24 horas. Só guardamos uma marca de cada mensagem recebida (sem o texto) por 30 dias, para não processar a mesma duas vezes</li>
       <li>Os <strong>preços compartilhados de forma anônima</strong> ficam na base de preços por até <strong>90 dias</strong> sem atualização e, na base de análise, por até <strong>13 meses</strong> (400 dias). O registro pseudônimo de cada amostra é apagado em <strong>30 dias</strong>, ou antes, se você excluir a conta</li>
       <li>Os <strong>preços que o agente viu para a sua casa</strong> são substituídos a cada nova busca do mesmo item no mesmo mercado e apagados automaticamente <strong>30 dias</strong> depois da última vez que foram vistos; saem também quando a casa é apagada</li>
       <li>Os <strong>dados de uso</strong> pseudonimizados ficam guardados por até <strong>13 meses</strong> (400 dias) e depois são apagados automaticamente. Se você excluir a conta antes disso, eles são apagados em até <strong>24 horas</strong> (ver seção 7)</li>
